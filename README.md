@@ -47,11 +47,10 @@ road_density/
 ├── environment.yml
 ├── data/
 │   ├── inputs/
-│   │   ├── roads_input.gpkg
-│   │   └── region_mask.shp
+│   │   └── .gitkeep
 │   └── outputs/
-│       ├── road_density_<res>deg.gpkg
-│       ├── road_density_<res>deg.nc
+│       ├── MyRegion_Roads_road_density.gpkg
+│       ├── MyRegion_Roads_road_density.nc
 │       └── logs/
 ├── scripts/
 │   ├── compute_road_density.py
@@ -65,6 +64,9 @@ road_density/
 ## Testing
 - Provide sample inputs in `data/inputs/`.
 - Run the CLI script and inspect summary logs.
+
+## Data Note
+Input datasets and generated density products are not included in this repository. Keep local road vectors, region masks, GeoPackage outputs, NetCDF outputs, validation files, and job logs outside Git or under the ignored `data/`, `validation/`, and `jobs_logs/` folders.
 
 ## License
 Specify the desired license terms for your distribution.

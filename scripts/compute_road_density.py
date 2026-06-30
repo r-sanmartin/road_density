@@ -227,7 +227,7 @@ def compute_road_density(
         )
 
         res_label = _format_resolution_label(res_deg)
-        gpkg_path = output_path / f"{out_prefix}_road_density_{res_label}deg.gpkg"
+        gpkg_path = output_path / f"{out_prefix}_road_density.gpkg"
         LOGGER.info("Writing GeoPackage output to %s", gpkg_path)
         vector_grid.to_file(gpkg_path, layer="road_density", driver="GPKG")
 
@@ -261,7 +261,7 @@ def compute_road_density(
         dataset["road_length"].attrs["units"] = "km"
         dataset["cell_area"].attrs["units"] = "km^2"
 
-        netcdf_path = output_path / f"{out_prefix}_road_density_{res_label}deg.nc"
+        netcdf_path = output_path / f"{out_prefix}_road_density.nc"
         LOGGER.info("Writing NetCDF output to %s", netcdf_path)
         dataset.to_netcdf(netcdf_path)
 

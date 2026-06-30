@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local data and generated outputs are intentionally not versioned.
+data/inputs/*
+!data/inputs/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+validation/
+jobs_logs/
+
+# Common geospatial sidecar/temp files.
+*.gpkg-shm
+*.gpkg-wal
+.DS_Store
